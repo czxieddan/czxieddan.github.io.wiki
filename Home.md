@@ -1,6 +1,6 @@
-### czxieddan.top
+# czxieddan.top
 This project was used to construct _CzXieDdan's personal blog_.
-
+## czxieddan.github.io
 This project uses the **[hexo](https://hexo.io/zh-cn/)** & **[Chic](https://github.com/Siricee/hexo-theme-Chic)** & **[mmdjiji](https://github.com/mmdjiji/hexo-template)** & **[DID321](https://github.com/DID321/did321.github.io)** & **[X](https://x.com)** .
 I would like to thank the providers of the above open source projects.
 
